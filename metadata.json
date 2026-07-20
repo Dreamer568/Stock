@@ -1,0 +1,6 @@
+{
+  "name": "Stock Tab Dashboard",
+  "description": "A tabbed stock market workspace with a real-time updating stock market trend chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
